@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global layout and design tokens for the app. */
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply font-body text-slate-800 bg-slate-50;
+  min-height: 100vh;
+  background-image:
+    radial-gradient(circle at 15% 20%, rgba(17, 181, 154, 0.12) 0, transparent 45%),
+    radial-gradient(circle at 90% 5%, rgba(249, 139, 16, 0.12) 0, transparent 40%),
+    linear-gradient(120deg, #f8fffc 0%, #f9fcff 40%, #fffdf8 100%);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.glass-card {
+  @apply bg-white/75 backdrop-blur-sm border border-white/60 shadow-glass rounded-2xl;
+}
+
+.page-title {
+  @apply font-display text-2xl md:text-3xl font-semibold text-slate-900;
+}
+
+.page-subtitle {
+  @apply mt-2 text-sm md:text-base text-slate-600;
+}
